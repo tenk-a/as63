@@ -71,6 +71,12 @@ call :ase -y2 -otst_fwdopt.o tst_fwdopt.s
 call :ase -t=lwasm -y2 -otst_fwdopt-lw.o tst_fwdopt.s
 call :ase -t=vasm -y2 -otst_fwdopt-vasm.o tst_fwdopt.s
 
+:: Encoding / pragma checks (needs python).
+@echo [python] test_encoding.py
+python test_encoding.py ..\bin\as63.exe
+if errorlevel 1 set "result=1"
+echo:
+
 goto END
 
 :asm
