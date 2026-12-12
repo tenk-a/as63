@@ -21,3 +21,5 @@ err.txt
 *.py
 AGENTS*.md
 .agents*
+dist
+package
